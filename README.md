@@ -25,6 +25,8 @@ projects, UI/UX concepts, and responsive website templates.
 - Tailwind CSS
 - React
 - Next.js
+- php
+- Laravel 
 
 ## Purpose
 To explore, build, organize, and showcase modern web
