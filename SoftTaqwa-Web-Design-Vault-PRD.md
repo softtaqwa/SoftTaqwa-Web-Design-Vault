@@ -6,6 +6,7 @@
 **Repository:** `SoftTaqwa-Web-Design-Vault`\
 **Brand:** by SoftTaqwa\
 **Document version:** 1.0\
+**GitHub link:** `https://github.com/softtaqwa/SoftTaqwa-Web-Design-Vault`\
 **Status:** Initial product specification\
 **Date:** 7 December 2026
 
